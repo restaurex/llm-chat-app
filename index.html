@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat com LLM - Azure OpenAI</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="chat-header">
+            <h1>Chat com LLM</h1>
+            <p class="subtitle">Powered by Azure OpenAI</p>
+        </div>
+
+        <div class="chat-messages" id="chatMessages">
+            <div class="message system-message">
+                <p>Bem-vindo ao Chat com LLM! Faça suas perguntas sobre conhecimentos gerais.</p>
+            </div>
+        </div>
+
+        <div class="chat-input-container">
+            <form id="chatForm" onsubmit="sendMessage(event)">
+                <div class="input-group">
+                    <input 
+                        type="text" 
+                        id="messageInput" 
+                        placeholder="Digite sua pergunta aqui..."
+                        autocomplete="off"
+                    >
+                    <button type="submit" id="sendButton">Enviar</button>
+                </div>
+                <div class="loading-indicator" id="loadingIndicator" style="display: none;">
+                    <span class="spinner"></span>
+                    <span>Processando...</span>
+                </div>
+            </form>
+        </div>
+
+        <div class="footer">
+            <p>Esta aplicação utiliza Azure OpenAI Service para processar suas perguntas.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

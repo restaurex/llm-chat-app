@@ -1,0 +1,26 @@
+{
+  "name": "llm-chat-app",
+  "version": "1.0.0",
+  "description": "Aplicação de chat com LLM usando Azure OpenAI Service",
+  "main": "index.js",
+  "scripts": {
+    "dev:frontend": "cd frontend && python3 -m http.server 8000",
+    "dev:backend": "cd backend && func start",
+    "build": "echo 'No build step required for this simple app'",
+    "deploy": "echo 'See deployment guide in docs/DEPLOYMENT.md'"
+  },
+  "keywords": [
+    "chat",
+    "llm",
+    "azure",
+    "openai",
+    "generative-ai"
+  ],
+  "author": "Seu Nome",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/seu-usuario/llm-chat-app.git"
+  }
+}
+
